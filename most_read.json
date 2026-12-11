@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T22:21:01+00:00",
+  "updated_at": "2026-12-11T23:13:03+00:00",
   "period": "all_time",
   "metric": "abstract_views_plus_file_downloads",
   "articles_checked": 164,
@@ -14,9 +14,9 @@
       "issue": "3",
       "date": "2022/10/31",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1795,
-      "pdf": 2168,
-      "total": 3963
+      "abstract": 1800,
+      "pdf": 2171,
+      "total": 3971
     },
     {
       "id": 134,
@@ -28,9 +28,9 @@
       "issue": "7",
       "date": "2024/10/30",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 2788,
-      "pdf": 1123,
-      "total": 3911
+      "abstract": 2801,
+      "pdf": 1124,
+      "total": 3925
     },
     {
       "id": 166,
@@ -42,9 +42,9 @@
       "issue": "9",
       "date": "2025/10/23",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 2079,
-      "pdf": 1537,
-      "total": 3616
+      "abstract": 2083,
+      "pdf": 1539,
+      "total": 3622
     },
     {
       "id": 25,
@@ -57,9 +57,9 @@
       "issue": "3",
       "date": "2022/10/31",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1704,
-      "pdf": 1833,
-      "total": 3537
+      "abstract": 1708,
+      "pdf": 1836,
+      "total": 3544
     },
     {
       "id": 29,
@@ -72,9 +72,9 @@
       "issue": "3",
       "date": "2022/10/31",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 944,
-      "pdf": 2235,
-      "total": 3179
+      "abstract": 948,
+      "pdf": 2238,
+      "total": 3186
     },
     {
       "id": 66,
@@ -86,9 +86,9 @@
       "issue": "5",
       "date": "2023/10/18",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1657,
-      "pdf": 1238,
-      "total": 2895
+      "abstract": 1660,
+      "pdf": 1240,
+      "total": 2900
     },
     {
       "id": 15,
@@ -100,9 +100,9 @@
       "issue": "1",
       "date": "2021/10/28",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1787,
-      "pdf": 1001,
-      "total": 2788
+      "abstract": 1791,
+      "pdf": 1002,
+      "total": 2793
     },
     {
       "id": 220,
@@ -114,9 +114,9 @@
       "issue": "9",
       "date": "2025/10/23",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1213,
-      "pdf": 1547,
-      "total": 2760
+      "abstract": 1217,
+      "pdf": 1548,
+      "total": 2765
     },
     {
       "id": 141,
@@ -128,9 +128,9 @@
       "issue": "7",
       "date": "2024/10/30",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1240,
-      "pdf": 1462,
-      "total": 2702
+      "abstract": 1243,
+      "pdf": 1463,
+      "total": 2706
     },
     {
       "id": 117,
@@ -142,9 +142,9 @@
       "issue": "6",
       "date": "2024/04/30",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1789,
-      "pdf": 805,
-      "total": 2594
+      "abstract": 1794,
+      "pdf": 806,
+      "total": 2600
     },
     {
       "id": 197,
@@ -156,9 +156,9 @@
       "issue": "8",
       "date": "2025/04/30",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1516,
-      "pdf": 1003,
-      "total": 2519
+      "abstract": 1520,
+      "pdf": 1004,
+      "total": 2524
     },
     {
       "id": 143,
@@ -171,9 +171,9 @@
       "issue": "7",
       "date": "2024/10/30",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1664,
-      "pdf": 842,
-      "total": 2506
+      "abstract": 1667,
+      "pdf": 843,
+      "total": 2510
     },
     {
       "id": 146,
@@ -185,9 +185,9 @@
       "issue": "7",
       "date": "2024/10/30",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1979,
-      "pdf": 495,
-      "total": 2474
+      "abstract": 1982,
+      "pdf": 496,
+      "total": 2478
     },
     {
       "id": 122,
@@ -199,9 +199,9 @@
       "issue": "6",
       "date": "2024/04/30",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1276,
-      "pdf": 1181,
-      "total": 2457
+      "abstract": 1279,
+      "pdf": 1183,
+      "total": 2462
     },
     {
       "id": 232,
@@ -213,9 +213,9 @@
       "issue": "9",
       "date": "2025/10/23",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1252,
-      "pdf": 1143,
-      "total": 2395
+      "abstract": 1257,
+      "pdf": 1144,
+      "total": 2401
     },
     {
       "id": 248,
@@ -227,9 +227,9 @@
       "issue": "9",
       "date": "2025/10/23",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1428,
-      "pdf": 964,
-      "total": 2392
+      "abstract": 1433,
+      "pdf": 966,
+      "total": 2399
     },
     {
       "id": 165,
@@ -241,9 +241,9 @@
       "issue": "9",
       "date": "2025/10/23",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1059,
-      "pdf": 1330,
-      "total": 2389
+      "abstract": 1062,
+      "pdf": 1332,
+      "total": 2394
     },
     {
       "id": 60,
@@ -255,9 +255,9 @@
       "issue": "4",
       "date": "2023/05/04",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1433,
-      "pdf": 944,
-      "total": 2377
+      "abstract": 1438,
+      "pdf": 945,
+      "total": 2383
     },
     {
       "id": 155,
@@ -269,9 +269,9 @@
       "issue": "8",
       "date": "2025/04/30",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1516,
-      "pdf": 808,
-      "total": 2324
+      "abstract": 1521,
+      "pdf": 811,
+      "total": 2332
     },
     {
       "id": 243,
@@ -283,9 +283,9 @@
       "issue": "9",
       "date": "2025/10/23",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1160,
-      "pdf": 1146,
-      "total": 2306
+      "abstract": 1164,
+      "pdf": 1147,
+      "total": 2311
     },
     {
       "id": 268,
@@ -298,9 +298,9 @@
       "issue": "9",
       "date": "2025/10/23",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1642,
-      "pdf": 639,
-      "total": 2281
+      "abstract": 1646,
+      "pdf": 640,
+      "total": 2286
     },
     {
       "id": 63,
@@ -312,9 +312,9 @@
       "issue": "4",
       "date": "2023/05/04",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 765,
-      "pdf": 1509,
-      "total": 2274
+      "abstract": 769,
+      "pdf": 1512,
+      "total": 2281
     },
     {
       "id": 44,
@@ -327,9 +327,9 @@
       "issue": "3",
       "date": "2022/10/31",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1085,
-      "pdf": 1103,
-      "total": 2188
+      "abstract": 1088,
+      "pdf": 1104,
+      "total": 2192
     },
     {
       "id": 33,
@@ -341,9 +341,9 @@
       "issue": "3",
       "date": "2022/10/31",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1063,
-      "pdf": 1116,
-      "total": 2179
+      "abstract": 1066,
+      "pdf": 1117,
+      "total": 2183
     },
     {
       "id": 84,
@@ -356,9 +356,9 @@
       "issue": "5",
       "date": "2023/10/18",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1611,
-      "pdf": 556,
-      "total": 2167
+      "abstract": 1615,
+      "pdf": 557,
+      "total": 2172
     },
     {
       "id": 19,
@@ -372,9 +372,9 @@
       "issue": "1",
       "date": "2021/10/28",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1367,
-      "pdf": 777,
-      "total": 2144
+      "abstract": 1372,
+      "pdf": 780,
+      "total": 2152
     },
     {
       "id": 93,
@@ -386,9 +386,9 @@
       "issue": "6",
       "date": "2024/04/30",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1400,
-      "pdf": 740,
-      "total": 2140
+      "abstract": 1404,
+      "pdf": 741,
+      "total": 2145
     },
     {
       "id": 320,
@@ -400,9 +400,9 @@
       "issue": "10",
       "date": "2026/04/22",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 930,
-      "pdf": 1192,
-      "total": 2122
+      "abstract": 936,
+      "pdf": 1196,
+      "total": 2132
     },
     {
       "id": 234,
@@ -414,9 +414,9 @@
       "issue": "9",
       "date": "2025/10/23",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1333,
-      "pdf": 760,
-      "total": 2093
+      "abstract": 1343,
+      "pdf": 764,
+      "total": 2107
     },
     {
       "id": 6,
@@ -429,15 +429,15 @@
       "issue": "2",
       "date": "2022/04/28",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1104,
-      "pdf": 944,
-      "total": 2048
+      "abstract": 1108,
+      "pdf": 945,
+      "total": 2053
     }
   ],
   "last_90_days": {
     "period": "last_90_days",
-    "from": "2026-09-10",
-    "through": "2026-12-09",
+    "from": "2026-09-11",
+    "through": "2026-12-10",
     "method": "historical_events_plus_snapshot_deltas",
     "coverage": "partial",
     "missing_event_days": [
@@ -448,20 +448,6 @@
     "articles_ranked": 164,
     "top_30": [
       {
-        "id": 363,
-        "title": "Yazılan ve Okunan Beden: Osmanlı Kültüründe Kıyâfet İlmi",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/363",
-        "authors": [
-          "İrvin Cemil Schick"
-        ],
-        "issue": "11",
-        "date": "2026/10/28",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 460,
-        "pdf": 243,
-        "total": 703
-      },
-      {
         "id": 134,
         "title": "From Polyphony to \"Dual Authorship\": Transfictional Voices in Benden’iz James Joyce",
         "url": "https://nesirdergisi.com/index.php/nesir/article/view/134",
@@ -471,9 +457,23 @@
         "issue": "7",
         "date": "2024/10/30",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 610,
-        "pdf": 91,
-        "total": 701
+        "abstract": 652,
+        "pdf": 92,
+        "total": 744
+      },
+      {
+        "id": 363,
+        "title": "Yazılan ve Okunan Beden: Osmanlı Kültüründe Kıyâfet İlmi",
+        "url": "https://nesirdergisi.com/index.php/nesir/article/view/363",
+        "authors": [
+          "İrvin Cemil Schick"
+        ],
+        "issue": "11",
+        "date": "2026/10/28",
+        "journal": "Nesir:  Journal of Literary Studies",
+        "abstract": 474,
+        "pdf": 248,
+        "total": 722
       },
       {
         "id": 320,
@@ -485,9 +485,9 @@
         "issue": "10",
         "date": "2026/04/22",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 413,
-        "pdf": 264,
-        "total": 677
+        "abstract": 416,
+        "pdf": 269,
+        "total": 685
       },
       {
         "id": 409,
@@ -499,9 +499,9 @@
         "issue": "11",
         "date": "2026/10/28",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 351,
-        "pdf": 312,
-        "total": 663
+        "abstract": 357,
+        "pdf": 317,
+        "total": 674
       },
       {
         "id": 327,
@@ -513,9 +513,9 @@
         "issue": "10",
         "date": "2026/04/22",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 382,
-        "pdf": 261,
-        "total": 643
+        "abstract": 390,
+        "pdf": 280,
+        "total": 670
       },
       {
         "id": 318,
@@ -527,9 +527,9 @@
         "issue": "10",
         "date": "2026/04/22",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 432,
-        "pdf": 207,
-        "total": 639
+        "abstract": 437,
+        "pdf": 208,
+        "total": 645
       },
       {
         "id": 301,
@@ -541,9 +541,9 @@
         "issue": "10",
         "date": "2026/04/22",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 390,
-        "pdf": 229,
-        "total": 619
+        "abstract": 396,
+        "pdf": 234,
+        "total": 630
       },
       {
         "id": 343,
@@ -555,9 +555,9 @@
         "issue": "11",
         "date": "2026/10/28",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 367,
-        "pdf": 233,
-        "total": 600
+        "abstract": 377,
+        "pdf": 236,
+        "total": 613
       },
       {
         "id": 329,
@@ -569,9 +569,9 @@
         "issue": "10",
         "date": "2026/04/22",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 430,
-        "pdf": 159,
-        "total": 589
+        "abstract": 443,
+        "pdf": 164,
+        "total": 607
       },
       {
         "id": 166,
@@ -583,9 +583,9 @@
         "issue": "9",
         "date": "2025/10/23",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 367,
-        "pdf": 207,
-        "total": 574
+        "abstract": 375,
+        "pdf": 211,
+        "total": 586
       },
       {
         "id": 340,
@@ -597,9 +597,9 @@
         "issue": "10",
         "date": "2026/04/22",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 432,
-        "pdf": 139,
-        "total": 571
+        "abstract": 441,
+        "pdf": 144,
+        "total": 585
       },
       {
         "id": 324,
@@ -612,9 +612,9 @@
         "issue": "10",
         "date": "2026/04/22",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 436,
-        "pdf": 133,
-        "total": 569
+        "abstract": 443,
+        "pdf": 134,
+        "total": 577
       },
       {
         "id": 66,
@@ -626,9 +626,9 @@
         "issue": "5",
         "date": "2023/10/18",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 405,
-        "pdf": 156,
-        "total": 561
+        "abstract": 415,
+        "pdf": 159,
+        "total": 574
       },
       {
         "id": 307,
@@ -641,9 +641,9 @@
         "issue": "10",
         "date": "2026/04/22",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 448,
-        "pdf": 112,
-        "total": 560
+        "abstract": 456,
+        "pdf": 113,
+        "total": 569
       },
       {
         "id": 230,
@@ -655,9 +655,9 @@
         "issue": "11",
         "date": "2026/10/28",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 314,
-        "pdf": 237,
-        "total": 551
+        "abstract": 322,
+        "pdf": 241,
+        "total": 563
       },
       {
         "id": 319,
@@ -669,9 +669,9 @@
         "issue": "10",
         "date": "2026/04/22",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 436,
+        "abstract": 447,
         "pdf": 110,
-        "total": 546
+        "total": 557
       },
       {
         "id": 146,
@@ -683,9 +683,9 @@
         "issue": "7",
         "date": "2024/10/30",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 430,
+        "abstract": 436,
         "pdf": 106,
-        "total": 536
+        "total": 542
       },
       {
         "id": 257,
@@ -697,23 +697,9 @@
         "issue": "9",
         "date": "2025/10/23",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 406,
-        "pdf": 124,
-        "total": 530
-      },
-      {
-        "id": 331,
-        "title": "Three Empires and Persian Historiography: The Thought of Muṣliḥ al-Dīn Lārī: Nilab Saeedi, Routledge, 2025. 224 pp: ISBN 9781003660507",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/331",
-        "authors": [
-          "Muhammed Salih Sefiloğlu"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 421,
-        "pdf": 108,
-        "total": 529
+        "abstract": 414,
+        "pdf": 125,
+        "total": 539
       },
       {
         "id": 303,
@@ -725,9 +711,23 @@
         "issue": "10",
         "date": "2026/04/22",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 373,
-        "pdf": 147,
-        "total": 520
+        "abstract": 386,
+        "pdf": 150,
+        "total": 536
+      },
+      {
+        "id": 331,
+        "title": "Three Empires and Persian Historiography: The Thought of Muṣliḥ al-Dīn Lārī: Nilab Saeedi, Routledge, 2025. 224 pp: ISBN 9781003660507",
+        "url": "https://nesirdergisi.com/index.php/nesir/article/view/331",
+        "authors": [
+          "Muhammed Salih Sefiloğlu"
+        ],
+        "issue": "10",
+        "date": "2026/04/22",
+        "journal": "Nesir:  Journal of Literary Studies",
+        "abstract": 426,
+        "pdf": 109,
+        "total": 535
       },
       {
         "id": 332,
@@ -739,23 +739,9 @@
         "issue": "10",
         "date": "2026/04/22",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 385,
-        "pdf": 124,
-        "total": 509
-      },
-      {
-        "id": 336,
-        "title": "Muharrir ve Edip Hüseyin Cahit: Asır Sonu Osmanlı Edebiyat ve Matbuat Âleminde Bir Yazar: Veysel Öztürk. Dergâh Yayınları. 2025. 389 pp: ISBN 9786259556185",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/336",
-        "authors": [
-          "Deniz Aktan Küçük"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 379,
+        "abstract": 398,
         "pdf": 130,
-        "total": 509
+        "total": 528
       },
       {
         "id": 334,
@@ -767,37 +753,23 @@
         "issue": "10",
         "date": "2026/04/22",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 376,
+        "abstract": 385,
+        "pdf": 134,
+        "total": 519
+      },
+      {
+        "id": 336,
+        "title": "Muharrir ve Edip Hüseyin Cahit: Asır Sonu Osmanlı Edebiyat ve Matbuat Âleminde Bir Yazar: Veysel Öztürk. Dergâh Yayınları. 2025. 389 pp: ISBN 9786259556185",
+        "url": "https://nesirdergisi.com/index.php/nesir/article/view/336",
+        "authors": [
+          "Deniz Aktan Küçük"
+        ],
+        "issue": "10",
+        "date": "2026/04/22",
+        "journal": "Nesir:  Journal of Literary Studies",
+        "abstract": 386,
         "pdf": 130,
-        "total": 506
-      },
-      {
-        "id": 299,
-        "title": "Tragic Vision and Secular Reconciliation with the Divine  in Safiye Erol’s Ülker Fırtınası (Storm of the Pleiades)",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/299",
-        "authors": [
-          "Ahmed Nuri"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 374,
-        "pdf": 125,
-        "total": 499
-      },
-      {
-        "id": 323,
-        "title": "“Lafzdan Zîrâ ki Ma‘nâdır Garaz”: Eski Türk Edebiyatında Lafız, Mana ve Niyet",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/323",
-        "authors": [
-          "Abdullah Tahir Özdemir"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 370,
-        "pdf": 129,
-        "total": 499
+        "total": 516
       },
       {
         "id": 399,
@@ -809,9 +781,37 @@
         "issue": "11",
         "date": "2026/10/28",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 332,
-        "pdf": 158,
-        "total": 490
+        "abstract": 346,
+        "pdf": 163,
+        "total": 509
+      },
+      {
+        "id": 299,
+        "title": "Tragic Vision and Secular Reconciliation with the Divine  in Safiye Erol’s Ülker Fırtınası (Storm of the Pleiades)",
+        "url": "https://nesirdergisi.com/index.php/nesir/article/view/299",
+        "authors": [
+          "Ahmed Nuri"
+        ],
+        "issue": "10",
+        "date": "2026/04/22",
+        "journal": "Nesir:  Journal of Literary Studies",
+        "abstract": 382,
+        "pdf": 125,
+        "total": 507
+      },
+      {
+        "id": 323,
+        "title": "“Lafzdan Zîrâ ki Ma‘nâdır Garaz”: Eski Türk Edebiyatında Lafız, Mana ve Niyet",
+        "url": "https://nesirdergisi.com/index.php/nesir/article/view/323",
+        "authors": [
+          "Abdullah Tahir Özdemir"
+        ],
+        "issue": "10",
+        "date": "2026/04/22",
+        "journal": "Nesir:  Journal of Literary Studies",
+        "abstract": 376,
+        "pdf": 129,
+        "total": 505
       },
       {
         "id": 429,
@@ -823,23 +823,9 @@
         "issue": "11",
         "date": "2026/10/28",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 349,
-        "pdf": 134,
-        "total": 483
-      },
-      {
-        "id": 314,
-        "title": "Literature as a Site of Speculative Thought: On Method and Encounter",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/314",
-        "authors": [
-          "Emre Sünter"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 365,
-        "pdf": 108,
-        "total": 473
+        "abstract": 359,
+        "pdf": 140,
+        "total": 499
       },
       {
         "id": 308,
@@ -851,9 +837,23 @@
         "issue": "10",
         "date": "2026/04/22",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 352,
+        "abstract": 365,
         "pdf": 120,
-        "total": 472
+        "total": 485
+      },
+      {
+        "id": 314,
+        "title": "Literature as a Site of Speculative Thought: On Method and Encounter",
+        "url": "https://nesirdergisi.com/index.php/nesir/article/view/314",
+        "authors": [
+          "Emre Sünter"
+        ],
+        "issue": "10",
+        "date": "2026/04/22",
+        "journal": "Nesir:  Journal of Literary Studies",
+        "abstract": 374,
+        "pdf": 111,
+        "total": 485
       },
       {
         "id": 158,
@@ -865,16 +865,16 @@
         "issue": "9",
         "date": "2025/10/23",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 294,
-        "pdf": 170,
-        "total": 464
+        "abstract": 306,
+        "pdf": 178,
+        "total": 484
       }
     ]
   },
   "last_365_days": {
     "period": "last_365_days",
-    "from": "2025-12-10",
-    "through": "2026-12-09",
+    "from": "2025-12-11",
+    "through": "2026-12-10",
     "method": "historical_events_plus_snapshot_deltas",
     "coverage": "partial",
     "missing_event_days": [
@@ -894,9 +894,9 @@
         "issue": "9",
         "date": "2025/10/23",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1943,
-        "pdf": 1408,
-        "total": 3351
+        "abstract": 1949,
+        "pdf": 1413,
+        "total": 3362
       },
       {
         "id": 220,
@@ -908,9 +908,23 @@
         "issue": "9",
         "date": "2025/10/23",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 980,
-        "pdf": 1452,
-        "total": 2432
+        "abstract": 989,
+        "pdf": 1457,
+        "total": 2446
+      },
+      {
+        "id": 134,
+        "title": "From Polyphony to \"Dual Authorship\": Transfictional Voices in Benden’iz James Joyce",
+        "url": "https://nesirdergisi.com/index.php/nesir/article/view/134",
+        "authors": [
+          "Hilal Erkazancı Durmuş"
+        ],
+        "issue": "7",
+        "date": "2024/10/30",
+        "journal": "Nesir:  Journal of Literary Studies",
+        "abstract": 1645,
+        "pdf": 611,
+        "total": 2256
       },
       {
         "id": 29,
@@ -923,23 +937,9 @@
         "issue": "3",
         "date": "2022/10/31",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 542,
+        "abstract": 547,
         "pdf": 1684,
-        "total": 2226
-      },
-      {
-        "id": 134,
-        "title": "From Polyphony to \"Dual Authorship\": Transfictional Voices in Benden’iz James Joyce",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/134",
-        "authors": [
-          "Hilal Erkazancı Durmuş"
-        ],
-        "issue": "7",
-        "date": "2024/10/30",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1608,
-        "pdf": 610,
-        "total": 2218
+        "total": 2231
       },
       {
         "id": 165,
@@ -951,9 +951,9 @@
         "issue": "9",
         "date": "2025/10/23",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 937,
-        "pdf": 1247,
-        "total": 2184
+        "abstract": 940,
+        "pdf": 1248,
+        "total": 2188
       },
       {
         "id": 320,
@@ -965,9 +965,9 @@
         "issue": "10",
         "date": "2026/04/22",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 922,
-        "pdf": 1205,
-        "total": 2127
+        "abstract": 930,
+        "pdf": 1212,
+        "total": 2142
       },
       {
         "id": 232,
@@ -979,9 +979,9 @@
         "issue": "9",
         "date": "2025/10/23",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1058,
+        "abstract": 1062,
         "pdf": 1014,
-        "total": 2072
+        "total": 2076
       },
       {
         "id": 268,
@@ -994,9 +994,9 @@
         "issue": "9",
         "date": "2025/10/23",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1489,
-        "pdf": 561,
-        "total": 2050
+        "abstract": 1494,
+        "pdf": 560,
+        "total": 2054
       },
       {
         "id": 243,
@@ -1008,9 +1008,9 @@
         "issue": "9",
         "date": "2025/10/23",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 965,
-        "pdf": 1080,
-        "total": 2045
+        "abstract": 967,
+        "pdf": 1081,
+        "total": 2048
       },
       {
         "id": 248,
@@ -1022,9 +1022,9 @@
         "issue": "9",
         "date": "2025/10/23",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1195,
+        "abstract": 1196,
         "pdf": 839,
-        "total": 2034
+        "total": 2035
       },
       {
         "id": 327,
@@ -1036,9 +1036,9 @@
         "issue": "10",
         "date": "2026/04/22",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1046,
-        "pdf": 950,
-        "total": 1996
+        "abstract": 1055,
+        "pdf": 969,
+        "total": 2024
       },
       {
         "id": 301,
@@ -1050,9 +1050,9 @@
         "issue": "10",
         "date": "2026/04/22",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1015,
-        "pdf": 975,
-        "total": 1990
+        "abstract": 1021,
+        "pdf": 980,
+        "total": 2001
       },
       {
         "id": 319,
@@ -1064,9 +1064,9 @@
         "issue": "10",
         "date": "2026/04/22",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1095,
+        "abstract": 1107,
         "pdf": 893,
-        "total": 1988
+        "total": 2000
       },
       {
         "id": 141,
@@ -1078,9 +1078,9 @@
         "issue": "7",
         "date": "2024/10/30",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 718,
-        "pdf": 1269,
-        "total": 1987
+        "abstract": 723,
+        "pdf": 1270,
+        "total": 1993
       },
       {
         "id": 146,
@@ -1092,9 +1092,9 @@
         "issue": "7",
         "date": "2024/10/30",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1574,
+        "abstract": 1570,
         "pdf": 358,
-        "total": 1932
+        "total": 1928
       },
       {
         "id": 66,
@@ -1106,9 +1106,9 @@
         "issue": "5",
         "date": "2023/10/18",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1075,
-        "pdf": 809,
-        "total": 1884
+        "abstract": 1085,
+        "pdf": 813,
+        "total": 1898
       },
       {
         "id": 303,
@@ -1120,9 +1120,9 @@
         "issue": "10",
         "date": "2026/04/22",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1203,
-        "pdf": 670,
-        "total": 1873
+        "abstract": 1216,
+        "pdf": 674,
+        "total": 1890
       },
       {
         "id": 329,
@@ -1134,23 +1134,9 @@
         "issue": "10",
         "date": "2026/04/22",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1041,
-        "pdf": 767,
-        "total": 1808
-      },
-      {
-        "id": 21,
-        "title": "Reshaping the Balance: How Gilman Critiques and Constructs a Feminist Utopia in Herland",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/21",
-        "authors": [
-          "Chang Li"
-        ],
-        "issue": "3",
-        "date": "2022/10/31",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 924,
-        "pdf": 856,
-        "total": 1780
+        "abstract": 1054,
+        "pdf": 772,
+        "total": 1826
       },
       {
         "id": 231,
@@ -1162,9 +1148,23 @@
         "issue": "9",
         "date": "2025/10/23",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1326,
-        "pdf": 448,
-        "total": 1774
+        "abstract": 1338,
+        "pdf": 451,
+        "total": 1789
+      },
+      {
+        "id": 21,
+        "title": "Reshaping the Balance: How Gilman Critiques and Constructs a Feminist Utopia in Herland",
+        "url": "https://nesirdergisi.com/index.php/nesir/article/view/21",
+        "authors": [
+          "Chang Li"
+        ],
+        "issue": "3",
+        "date": "2022/10/31",
+        "journal": "Nesir:  Journal of Literary Studies",
+        "abstract": 925,
+        "pdf": 852,
+        "total": 1777
       },
       {
         "id": 197,
@@ -1176,9 +1176,9 @@
         "issue": "8",
         "date": "2025/04/30",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1024,
-        "pdf": 706,
-        "total": 1730
+        "abstract": 1027,
+        "pdf": 708,
+        "total": 1735
       },
       {
         "id": 63,
@@ -1190,9 +1190,9 @@
         "issue": "4",
         "date": "2023/05/04",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 509,
+        "abstract": 516,
         "pdf": 1217,
-        "total": 1726
+        "total": 1733
       },
       {
         "id": 25,
@@ -1205,9 +1205,9 @@
         "issue": "3",
         "date": "2022/10/31",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 834,
-        "pdf": 864,
-        "total": 1698
+        "abstract": 837,
+        "pdf": 865,
+        "total": 1702
       },
       {
         "id": 257,
@@ -1219,9 +1219,9 @@
         "issue": "9",
         "date": "2025/10/23",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1151,
-        "pdf": 541,
-        "total": 1692
+        "abstract": 1159,
+        "pdf": 542,
+        "total": 1701
       },
       {
         "id": 234,
@@ -1233,9 +1233,9 @@
         "issue": "9",
         "date": "2025/10/23",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1071,
-        "pdf": 613,
-        "total": 1684
+        "abstract": 1072,
+        "pdf": 617,
+        "total": 1689
       },
       {
         "id": 15,
@@ -1247,9 +1247,9 @@
         "issue": "1",
         "date": "2021/10/28",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1076,
-        "pdf": 571,
-        "total": 1647
+        "abstract": 1082,
+        "pdf": 573,
+        "total": 1655
       },
       {
         "id": 158,
@@ -1261,9 +1261,9 @@
         "issue": "9",
         "date": "2025/10/23",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1017,
-        "pdf": 625,
-        "total": 1642
+        "abstract": 1015,
+        "pdf": 622,
+        "total": 1637
       },
       {
         "id": 307,
@@ -1276,9 +1276,9 @@
         "issue": "10",
         "date": "2026/04/22",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1104,
-        "pdf": 518,
-        "total": 1622
+        "abstract": 1113,
+        "pdf": 519,
+        "total": 1632
       },
       {
         "id": 318,
@@ -1290,9 +1290,9 @@
         "issue": "10",
         "date": "2026/04/22",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1039,
-        "pdf": 574,
-        "total": 1613
+        "abstract": 1047,
+        "pdf": 575,
+        "total": 1622
       },
       {
         "id": 340,
@@ -1304,9 +1304,9 @@
         "issue": "10",
         "date": "2026/04/22",
         "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1069,
-        "pdf": 445,
-        "total": 1514
+        "abstract": 1080,
+        "pdf": 450,
+        "total": 1530
       }
     ]
   }
