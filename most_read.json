@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T21:15:25+00:00",
+  "updated_at": "2026-12-15T01:12:42+00:00",
   "period": "all_time",
   "metric": "abstract_views_plus_file_downloads",
   "articles_checked": 164,
@@ -14,9 +14,9 @@
       "issue": "3",
       "date": "2022/10/31",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1812,
-      "pdf": 2173,
-      "total": 3985
+      "abstract": 1830,
+      "pdf": 2178,
+      "total": 4008
     },
     {
       "id": 134,
@@ -28,9 +28,9 @@
       "issue": "7",
       "date": "2024/10/30",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 2813,
-      "pdf": 1125,
-      "total": 3938
+      "abstract": 2828,
+      "pdf": 1126,
+      "total": 3954
     },
     {
       "id": 166,
@@ -42,9 +42,9 @@
       "issue": "9",
       "date": "2025/10/23",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 2088,
-      "pdf": 1543,
-      "total": 3631
+      "abstract": 2105,
+      "pdf": 1547,
+      "total": 3652
     },
     {
       "id": 25,
@@ -57,9 +57,9 @@
       "issue": "3",
       "date": "2022/10/31",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1710,
-      "pdf": 1836,
-      "total": 3546
+      "abstract": 1720,
+      "pdf": 1840,
+      "total": 3560
     },
     {
       "id": 29,
@@ -72,9 +72,9 @@
       "issue": "3",
       "date": "2022/10/31",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 956,
-      "pdf": 2240,
-      "total": 3196
+      "abstract": 967,
+      "pdf": 2242,
+      "total": 3209
     },
     {
       "id": 66,
@@ -86,9 +86,9 @@
       "issue": "5",
       "date": "2023/10/18",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1669,
-      "pdf": 1243,
-      "total": 2912
+      "abstract": 1680,
+      "pdf": 1245,
+      "total": 2925
     },
     {
       "id": 15,
@@ -100,9 +100,9 @@
       "issue": "1",
       "date": "2021/10/28",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1795,
-      "pdf": 1002,
-      "total": 2797
+      "abstract": 1810,
+      "pdf": 1004,
+      "total": 2814
     },
     {
       "id": 220,
@@ -114,9 +114,9 @@
       "issue": "9",
       "date": "2025/10/23",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1222,
-      "pdf": 1549,
-      "total": 2771
+      "abstract": 1231,
+      "pdf": 1550,
+      "total": 2781
     },
     {
       "id": 141,
@@ -128,9 +128,9 @@
       "issue": "7",
       "date": "2024/10/30",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1246,
-      "pdf": 1463,
-      "total": 2709
+      "abstract": 1257,
+      "pdf": 1465,
+      "total": 2722
     },
     {
       "id": 117,
@@ -142,9 +142,9 @@
       "issue": "6",
       "date": "2024/04/30",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1796,
-      "pdf": 807,
-      "total": 2603
+      "abstract": 1807,
+      "pdf": 808,
+      "total": 2615
     },
     {
       "id": 197,
@@ -156,9 +156,9 @@
       "issue": "8",
       "date": "2025/04/30",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1522,
-      "pdf": 1006,
-      "total": 2528
+      "abstract": 1533,
+      "pdf": 1009,
+      "total": 2542
     },
     {
       "id": 143,
@@ -171,9 +171,9 @@
       "issue": "7",
       "date": "2024/10/30",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1672,
-      "pdf": 844,
-      "total": 2516
+      "abstract": 1684,
+      "pdf": 846,
+      "total": 2530
     },
     {
       "id": 146,
@@ -185,9 +185,9 @@
       "issue": "7",
       "date": "2024/10/30",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1985,
+      "abstract": 1994,
       "pdf": 496,
-      "total": 2481
+      "total": 2490
     },
     {
       "id": 122,
@@ -199,9 +199,9 @@
       "issue": "6",
       "date": "2024/04/30",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1281,
-      "pdf": 1183,
-      "total": 2464
+      "abstract": 1290,
+      "pdf": 1187,
+      "total": 2477
     },
     {
       "id": 232,
@@ -213,9 +213,9 @@
       "issue": "9",
       "date": "2025/10/23",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1261,
-      "pdf": 1144,
-      "total": 2405
+      "abstract": 1272,
+      "pdf": 1146,
+      "total": 2418
     },
     {
       "id": 248,
@@ -227,9 +227,9 @@
       "issue": "9",
       "date": "2025/10/23",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1438,
-      "pdf": 966,
-      "total": 2404
+      "abstract": 1450,
+      "pdf": 968,
+      "total": 2418
     },
     {
       "id": 165,
@@ -241,9 +241,9 @@
       "issue": "9",
       "date": "2025/10/23",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1065,
-      "pdf": 1334,
-      "total": 2399
+      "abstract": 1076,
+      "pdf": 1335,
+      "total": 2411
     },
     {
       "id": 60,
@@ -255,9 +255,9 @@
       "issue": "4",
       "date": "2023/05/04",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1441,
-      "pdf": 945,
-      "total": 2386
+      "abstract": 1451,
+      "pdf": 949,
+      "total": 2400
     },
     {
       "id": 155,
@@ -269,9 +269,9 @@
       "issue": "8",
       "date": "2025/04/30",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1523,
-      "pdf": 811,
-      "total": 2334
+      "abstract": 1532,
+      "pdf": 813,
+      "total": 2345
     },
     {
       "id": 243,
@@ -283,9 +283,9 @@
       "issue": "9",
       "date": "2025/10/23",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1167,
-      "pdf": 1147,
-      "total": 2314
+      "abstract": 1176,
+      "pdf": 1149,
+      "total": 2325
     },
     {
       "id": 268,
@@ -298,9 +298,9 @@
       "issue": "9",
       "date": "2025/10/23",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1650,
-      "pdf": 640,
-      "total": 2290
+      "abstract": 1663,
+      "pdf": 642,
+      "total": 2305
     },
     {
       "id": 63,
@@ -312,9 +312,9 @@
       "issue": "4",
       "date": "2023/05/04",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 771,
-      "pdf": 1514,
-      "total": 2285
+      "abstract": 779,
+      "pdf": 1516,
+      "total": 2295
     },
     {
       "id": 44,
@@ -327,9 +327,9 @@
       "issue": "3",
       "date": "2022/10/31",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1090,
-      "pdf": 1104,
-      "total": 2194
+      "abstract": 1099,
+      "pdf": 1108,
+      "total": 2207
     },
     {
       "id": 33,
@@ -341,9 +341,9 @@
       "issue": "3",
       "date": "2022/10/31",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1068,
-      "pdf": 1117,
-      "total": 2185
+      "abstract": 1081,
+      "pdf": 1120,
+      "total": 2201
     },
     {
       "id": 84,
@@ -356,9 +356,9 @@
       "issue": "5",
       "date": "2023/10/18",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1616,
-      "pdf": 560,
-      "total": 2176
+      "abstract": 1625,
+      "pdf": 561,
+      "total": 2186
     },
     {
       "id": 19,
@@ -372,9 +372,9 @@
       "issue": "1",
       "date": "2021/10/28",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1375,
+      "abstract": 1383,
       "pdf": 780,
-      "total": 2155
+      "total": 2163
     },
     {
       "id": 93,
@@ -386,9 +386,9 @@
       "issue": "6",
       "date": "2024/04/30",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1405,
-      "pdf": 741,
-      "total": 2146
+      "abstract": 1415,
+      "pdf": 743,
+      "total": 2158
     },
     {
       "id": 320,
@@ -400,9 +400,9 @@
       "issue": "10",
       "date": "2026/04/22",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 942,
-      "pdf": 1197,
-      "total": 2139
+      "abstract": 953,
+      "pdf": 1203,
+      "total": 2156
     },
     {
       "id": 234,
@@ -414,900 +414,23 @@
       "issue": "9",
       "date": "2025/10/23",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1348,
-      "pdf": 764,
-      "total": 2112
+      "abstract": 1358,
+      "pdf": 765,
+      "total": 2123
     },
     {
-      "id": 6,
-      "title": "Şeyh Ali’nin Ta’bîrnâme’sinde Rüya Türleri ve Hayvan Motifleri",
-      "url": "https://nesirdergisi.com/index.php/nesir/article/view/6",
+      "id": 38,
+      "title": "Sıradan ve Özgün Anlamlarıyla Ütopya/Distopya",
+      "url": "https://nesirdergisi.com/index.php/nesir/article/view/38",
       "authors": [
-        "Sevim Yılmaz Önder",
-        "Aslıhan Büyükşekerci"
+        "Emre Mert"
       ],
-      "issue": "2",
-      "date": "2022/04/28",
+      "issue": "3",
+      "date": "2022/10/31",
       "journal": "Nesir:  Journal of Literary Studies",
-      "abstract": 1109,
-      "pdf": 945,
-      "total": 2054
+      "abstract": 1019,
+      "pdf": 1042,
+      "total": 2061
     }
-  ],
-  "last_90_days": {
-    "period": "last_90_days",
-    "from": "2026-09-13",
-    "through": "2026-12-12",
-    "method": "historical_events_plus_snapshot_deltas",
-    "coverage": "partial",
-    "missing_event_days": [
-      "2026-11-07",
-      "2026-12-01"
-    ],
-    "articles_with_complete_window": 0,
-    "articles_ranked": 164,
-    "top_30": [
-      {
-        "id": 363,
-        "title": "Yazılan ve Okunan Beden: Osmanlı Kültüründe Kıyâfet İlmi",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/363",
-        "authors": [
-          "İrvin Cemil Schick"
-        ],
-        "issue": "11",
-        "date": "2026/10/28",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 507,
-        "pdf": 256,
-        "total": 763
-      },
-      {
-        "id": 134,
-        "title": "From Polyphony to \"Dual Authorship\": Transfictional Voices in Benden’iz James Joyce",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/134",
-        "authors": [
-          "Hilal Erkazancı Durmuş"
-        ],
-        "issue": "7",
-        "date": "2024/10/30",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 661,
-        "pdf": 93,
-        "total": 754
-      },
-      {
-        "id": 320,
-        "title": "The English Ghost: Unearthing Culture and Heritage Through Ghostlore",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/320",
-        "authors": [
-          "Seda Coşar Çelik"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 416,
-        "pdf": 270,
-        "total": 686
-      },
-      {
-        "id": 409,
-        "title": "Unutmak İçin Yürümek: Açık Şehir ve Uzun Yürüyüş’te Yapısal Travmanın Bedensel Formu",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/409",
-        "authors": [
-          "Esen Kara"
-        ],
-        "issue": "11",
-        "date": "2026/10/28",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 364,
-        "pdf": 321,
-        "total": 685
-      },
-      {
-        "id": 327,
-        "title": "Out of Tune with the World: Thrownness and Everyday Life in Jean Rhys’s Good Morning, Midnight and Tezer Özlü’s Zaman Dışı Yaşam",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/327",
-        "authors": [
-          "Evren Akaltun Akan"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 386,
-        "pdf": 279,
-        "total": 665
-      },
-      {
-        "id": 318,
-        "title": "Dünya Edebiyatı Konumunda Bilge Karasu",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/318",
-        "authors": [
-          "Azade Seyhan"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 442,
-        "pdf": 208,
-        "total": 650
-      },
-      {
-        "id": 301,
-        "title": "Comic Routines of the “Traditional” and the Text in Turkish Theatre",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/301",
-        "authors": [
-          "Nazlı M. Ümit"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 399,
-        "pdf": 242,
-        "total": 641
-      },
-      {
-        "id": 343,
-        "title": "Ömer Seyfettin’in “Aşk Dalgası”nda Manzaranın Keşfi, Kolektif Bilinç ve Bedenin Görünürlüğü",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/343",
-        "authors": [
-          "Şerif Eskin"
-        ],
-        "issue": "11",
-        "date": "2026/10/28",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 389,
-        "pdf": 241,
-        "total": 630
-      },
-      {
-        "id": 329,
-        "title": "Literature Against Life:  Communication and Evil in the Writings of Ömer Seyfettin (1884–1920)",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/329",
-        "authors": [
-          "Erik Blackthorne-O'Barr"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 444,
-        "pdf": 163,
-        "total": 607
-      },
-      {
-        "id": 166,
-        "title": "Love, Duty and Sacrifice: The Letters of Pargalı İbrāḥīm to Muḥsine Hanım",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/166",
-        "authors": [
-          "Nilab Saeedi"
-        ],
-        "issue": "9",
-        "date": "2025/10/23",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 373,
-        "pdf": 210,
-        "total": 583
-      },
-      {
-        "id": 340,
-        "title": "The Well-Tempered Reader: The Legitimization of Adab in the Arabic Literary Tradition: Sarah R. Bin Tyeer, University of California Press, 2026. 250 pp.: ISBN 9780520424982",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/340",
-        "authors": [
-          "Ahmet Barış Ekiz"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 432,
-        "pdf": 145,
-        "total": 577
-      },
-      {
-        "id": 230,
-        "title": "Temsil, Cinsiyet ve Mimesis: Millî Mücadele Dönemi Romanlarında Bedenin Anlamı",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/230",
-        "authors": [
-          "Gülsüm Berke"
-        ],
-        "issue": "11",
-        "date": "2026/10/28",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 329,
-        "pdf": 246,
-        "total": 575
-      },
-      {
-        "id": 66,
-        "title": "Ezra Pound Mecazi İmgeye Karşı: İmgecilik, Somut Doğrudanlık ve Yeni Eleştiri",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/66",
-        "authors": [
-          "Efe Murat Balıkcıoğlu"
-        ],
-        "issue": "5",
-        "date": "2023/10/18",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 415,
-        "pdf": 159,
-        "total": 574
-      },
-      {
-        "id": 324,
-        "title": "Fictionalizing History: Hilary Mantel’s New Historicist and Postmodern Reimagining of English National Narratives",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/324",
-        "authors": [
-          "Ahmet Yusuf Akyüz",
-          "İsmail Avcu"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 442,
-        "pdf": 132,
-        "total": 574
-      },
-      {
-        "id": 307,
-        "title": "Posthuman Childhood and the Pedagogy of Becoming in Ursula K. Le Guin’s Catwings Series",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/307",
-        "authors": [
-          "Başak Ağın",
-          "Serra Süeda Öztürk"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 452,
-        "pdf": 110,
-        "total": 562
-      },
-      {
-        "id": 319,
-        "title": "On Translation of Ottoman Poetry 1: My Mistake",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/319",
-        "authors": [
-          "Victoria Rowe Holbrook"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 446,
-        "pdf": 110,
-        "total": 556
-      },
-      {
-        "id": 146,
-        "title": "XIX-XX. Asır Osmanlısında Muzır Yahut Yasaklı Yayınlara Ait Belgeler: Ebu Müslim Destanı",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/146",
-        "authors": [
-          "Ali Kozan"
-        ],
-        "issue": "7",
-        "date": "2024/10/30",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 438,
-        "pdf": 105,
-        "total": 543
-      },
-      {
-        "id": 303,
-        "title": "Challenging Conventions: Love, Lovers, and Beloveds in Early Modern Ottoman Poetry: Christiane Czygan and Hatice Aynur, eds. De Gruyter, 2025. 206 pp.: ISBN: 9783111341545.",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/303",
-        "authors": [
-          "Enis Tombul"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 387,
-        "pdf": 151,
-        "total": 538
-      },
-      {
-        "id": 331,
-        "title": "Three Empires and Persian Historiography: The Thought of Muṣliḥ al-Dīn Lārī: Nilab Saeedi, Routledge, 2025. 224 pp: ISBN 9781003660507",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/331",
-        "authors": [
-          "Muhammed Salih Sefiloğlu"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 425,
-        "pdf": 106,
-        "total": 531
-      },
-      {
-        "id": 332,
-        "title": "Occasions for Poetry: Politics, Literature, and Imagination Among the Early Modern Ottomans: Oscar Aguirre-Mandujano, University of Pennsylvania Press, 2025. 228 pp.: ISBN 9781512827316",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/332",
-        "authors": [
-          "Nilab Saeedi"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 398,
-        "pdf": 132,
-        "total": 530
-      },
-      {
-        "id": 399,
-        "title": "The Machine’s Voice and Gaze: Discipline, Inscription, and Heterotopia in “Afrika Dansı”",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/399",
-        "authors": [
-          "Lütfiye Çetin"
-        ],
-        "issue": "11",
-        "date": "2026/10/28",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 355,
-        "pdf": 174,
-        "total": 529
-      },
-      {
-        "id": 257,
-        "title": "The Concept of Mimesis: History, Meaning, and Epistemic Context",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/257",
-        "authors": [
-          "Josef Früchtl"
-        ],
-        "issue": "9",
-        "date": "2025/10/23",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 397,
-        "pdf": 125,
-        "total": 522
-      },
-      {
-        "id": 334,
-        "title": "The Ottoman Canon and the Construction of Turkish and Arabic Literatures: Ceyhun Arslan, Edinburgh University Press, 2025. 248 pp.: ISBN 9781399525831.",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/334",
-        "authors": [
-          "Esra Tasdelen"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 383,
-        "pdf": 134,
-        "total": 517
-      },
-      {
-        "id": 429,
-        "title": "Adaptation in Turkish Literature, Cinema and Media: Seda Öz and Taner Can (eds.), Palgrave Macmillan, 2025. 241 pp.: ISBN 9783031744457",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/429",
-        "authors": [
-          "Florentina Gümüş"
-        ],
-        "issue": "11",
-        "date": "2026/10/28",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 369,
-        "pdf": 145,
-        "total": 514
-      },
-      {
-        "id": 336,
-        "title": "Muharrir ve Edip Hüseyin Cahit: Asır Sonu Osmanlı Edebiyat ve Matbuat Âleminde Bir Yazar: Veysel Öztürk. Dergâh Yayınları. 2025. 389 pp: ISBN 9786259556185",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/336",
-        "authors": [
-          "Deniz Aktan Küçük"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 384,
-        "pdf": 129,
-        "total": 513
-      },
-      {
-        "id": 299,
-        "title": "Tragic Vision and Secular Reconciliation with the Divine  in Safiye Erol’s Ülker Fırtınası (Storm of the Pleiades)",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/299",
-        "authors": [
-          "Ahmed Nuri"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 383,
-        "pdf": 122,
-        "total": 505
-      },
-      {
-        "id": 323,
-        "title": "“Lafzdan Zîrâ ki Ma‘nâdır Garaz”: Eski Türk Edebiyatında Lafız, Mana ve Niyet",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/323",
-        "authors": [
-          "Abdullah Tahir Özdemir"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 374,
-        "pdf": 126,
-        "total": 500
-      },
-      {
-        "id": 158,
-        "title": "Self as a Failed Project in Samuel Beckett’s Krapp’s Last Tape",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/158",
-        "authors": [
-          "Candan Kızılgöl Özdemir"
-        ],
-        "issue": "9",
-        "date": "2025/10/23",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 310,
-        "pdf": 179,
-        "total": 489
-      },
-      {
-        "id": 314,
-        "title": "Literature as a Site of Speculative Thought: On Method and Encounter",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/314",
-        "authors": [
-          "Emre Sünter"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 375,
-        "pdf": 112,
-        "total": 487
-      },
-      {
-        "id": 308,
-        "title": "Literature’s Refuge: Rewriting the Mediterranean Borderscape: William Stroebel, Princeton University Press, 2025. 320 pp.: ISBN 9780691266091",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/308",
-        "authors": [
-          "Hilal Bektaş"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 364,
-        "pdf": 117,
-        "total": 481
-      }
-    ]
-  },
-  "last_365_days": {
-    "period": "last_365_days",
-    "from": "2025-12-13",
-    "through": "2026-12-12",
-    "method": "historical_events_plus_snapshot_deltas",
-    "coverage": "partial",
-    "missing_event_days": [
-      "2026-11-07",
-      "2026-12-01"
-    ],
-    "articles_with_complete_window": 0,
-    "articles_ranked": 164,
-    "top_30": [
-      {
-        "id": 166,
-        "title": "Love, Duty and Sacrifice: The Letters of Pargalı İbrāḥīm to Muḥsine Hanım",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/166",
-        "authors": [
-          "Nilab Saeedi"
-        ],
-        "issue": "9",
-        "date": "2025/10/23",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1947,
-        "pdf": 1413,
-        "total": 3360
-      },
-      {
-        "id": 220,
-        "title": "Grotesque Sound Poetics and Performative Mimesis in Edith Sitwell’s “Polka”",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/220",
-        "authors": [
-          "Tuğba Karabulut"
-        ],
-        "issue": "9",
-        "date": "2025/10/23",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 980,
-        "pdf": 1458,
-        "total": 2438
-      },
-      {
-        "id": 134,
-        "title": "From Polyphony to \"Dual Authorship\": Transfictional Voices in Benden’iz James Joyce",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/134",
-        "authors": [
-          "Hilal Erkazancı Durmuş"
-        ],
-        "issue": "7",
-        "date": "2024/10/30",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1656,
-        "pdf": 611,
-        "total": 2267
-      },
-      {
-        "id": 29,
-        "title": "Beyond Punishment: Waiting Under the Panoptic Gaze in Aziz’s The Queue",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/29",
-        "authors": [
-          "Aqsa Eram",
-          "Mohd Raghibul Haque"
-        ],
-        "issue": "3",
-        "date": "2022/10/31",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 548,
-        "pdf": 1684,
-        "total": 2232
-      },
-      {
-        "id": 165,
-        "title": "Nâzım Hikmet'in Şiirlerinde Kötülük",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/165",
-        "authors": [
-          "Ürün Şen Sönmez"
-        ],
-        "issue": "9",
-        "date": "2025/10/23",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 938,
-        "pdf": 1248,
-        "total": 2186
-      },
-      {
-        "id": 320,
-        "title": "The English Ghost: Unearthing Culture and Heritage Through Ghostlore",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/320",
-        "authors": [
-          "Seda Coşar Çelik"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 936,
-        "pdf": 1216,
-        "total": 2152
-      },
-      {
-        "id": 232,
-        "title": "Wandering Metaphors, Woven Worlds: Icons, Buddha-Idols and Demon-Deities from Inner Asia and India to Ottoman Europe",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/232",
-        "authors": [
-          "Zakir Hussein Gul"
-        ],
-        "issue": "9",
-        "date": "2025/10/23",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1062,
-        "pdf": 1005,
-        "total": 2067
-      },
-      {
-        "id": 268,
-        "title": "Sanem: Farsî Verneküler Kuramlarında Mimesis",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/268",
-        "authors": [
-          "Samuel Hodgkin",
-          "Cevat Sucu"
-        ],
-        "issue": "9",
-        "date": "2025/10/23",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1491,
-        "pdf": 559,
-        "total": 2050
-      },
-      {
-        "id": 243,
-        "title": "Cumhuriyet Şiirinin Kısa Tarihi: Bastırılanın Dönüşü",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/243",
-        "authors": [
-          "Yalçın Armağan"
-        ],
-        "issue": "9",
-        "date": "2025/10/23",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 964,
-        "pdf": 1082,
-        "total": 2046
-      },
-      {
-        "id": 327,
-        "title": "Out of Tune with the World: Thrownness and Everyday Life in Jean Rhys’s Good Morning, Midnight and Tezer Özlü’s Zaman Dışı Yaşam",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/327",
-        "authors": [
-          "Evren Akaltun Akan"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1058,
-        "pdf": 970,
-        "total": 2028
-      },
-      {
-        "id": 248,
-        "title": "Sadeleştirilmiş Yaşam: Aristoteles'te Mimesis ve Şiirin Tümelliği",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/248",
-        "authors": [
-          "Hakan Yücefer"
-        ],
-        "issue": "9",
-        "date": "2025/10/23",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1189,
-        "pdf": 835,
-        "total": 2024
-      },
-      {
-        "id": 301,
-        "title": "Comic Routines of the “Traditional” and the Text in Turkish Theatre",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/301",
-        "authors": [
-          "Nazlı M. Ümit"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1029,
-        "pdf": 989,
-        "total": 2018
-      },
-      {
-        "id": 319,
-        "title": "On Translation of Ottoman Poetry 1: My Mistake",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/319",
-        "authors": [
-          "Victoria Rowe Holbrook"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1115,
-        "pdf": 894,
-        "total": 2009
-      },
-      {
-        "id": 141,
-        "title": "Halide Edib Adıvar: The Forgotten (Self-)Translator Behind the Writer",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/141",
-        "authors": [
-          "Nur Zeynep Kürük Erçetin"
-        ],
-        "issue": "7",
-        "date": "2024/10/30",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 719,
-        "pdf": 1270,
-        "total": 1989
-      },
-      {
-        "id": 146,
-        "title": "XIX-XX. Asır Osmanlısında Muzır Yahut Yasaklı Yayınlara Ait Belgeler: Ebu Müslim Destanı",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/146",
-        "authors": [
-          "Ali Kozan"
-        ],
-        "issue": "7",
-        "date": "2024/10/30",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1572,
-        "pdf": 359,
-        "total": 1931
-      },
-      {
-        "id": 66,
-        "title": "Ezra Pound Mecazi İmgeye Karşı: İmgecilik, Somut Doğrudanlık ve Yeni Eleştiri",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/66",
-        "authors": [
-          "Efe Murat Balıkcıoğlu"
-        ],
-        "issue": "5",
-        "date": "2023/10/18",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1084,
-        "pdf": 815,
-        "total": 1899
-      },
-      {
-        "id": 303,
-        "title": "Challenging Conventions: Love, Lovers, and Beloveds in Early Modern Ottoman Poetry: Christiane Czygan and Hatice Aynur, eds. De Gruyter, 2025. 206 pp.: ISBN: 9783111341545.",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/303",
-        "authors": [
-          "Enis Tombul"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1221,
-        "pdf": 677,
-        "total": 1898
-      },
-      {
-        "id": 329,
-        "title": "Literature Against Life:  Communication and Evil in the Writings of Ömer Seyfettin (1884–1920)",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/329",
-        "authors": [
-          "Erik Blackthorne-O'Barr"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1060,
-        "pdf": 773,
-        "total": 1833
-      },
-      {
-        "id": 21,
-        "title": "Reshaping the Balance: How Gilman Critiques and Constructs a Feminist Utopia in Herland",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/21",
-        "authors": [
-          "Chang Li"
-        ],
-        "issue": "3",
-        "date": "2022/10/31",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 930,
-        "pdf": 854,
-        "total": 1784
-      },
-      {
-        "id": 231,
-        "title": "Abject Mimesis: Grotesque Femininity and the Crisis of Representation in Lady Oracle and The Gaze",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/231",
-        "authors": [
-          "Henrieta Krupa"
-        ],
-        "issue": "9",
-        "date": "2025/10/23",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1333,
-        "pdf": 448,
-        "total": 1781
-      },
-      {
-        "id": 197,
-        "title": "Fuad Köprülü’nün Evrimi: Kozmopolit Düşünceden Millî Edebiyat Tarihine (1909-1913)",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/197",
-        "authors": [
-          "Fatih Altuğ"
-        ],
-        "issue": "8",
-        "date": "2025/04/30",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1030,
-        "pdf": 709,
-        "total": 1739
-      },
-      {
-        "id": 63,
-        "title": "The Voice of a Pragmatic Moralist: Slavery, Marriage, and Doppelgängers in P. Fahriye’s Turn-of-the-century Novella Dilfikâr (The Brokenhearted)",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/63",
-        "authors": [
-          "Iclal Vanwesenbeeck"
-        ],
-        "issue": "4",
-        "date": "2023/05/04",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 518,
-        "pdf": 1220,
-        "total": 1738
-      },
-      {
-        "id": 25,
-        "title": "Distopik Yazında Umudun Yolculuğu",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/25",
-        "authors": [
-          "Emrah Atasoy",
-          "Burcu Kayışcı Akkoyun"
-        ],
-        "issue": "3",
-        "date": "2022/10/31",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 832,
-        "pdf": 862,
-        "total": 1694
-      },
-      {
-        "id": 257,
-        "title": "The Concept of Mimesis: History, Meaning, and Epistemic Context",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/257",
-        "authors": [
-          "Josef Früchtl"
-        ],
-        "issue": "9",
-        "date": "2025/10/23",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1146,
-        "pdf": 540,
-        "total": 1686
-      },
-      {
-        "id": 234,
-        "title": "The Architecture of Mimesis in Plato and in the Quran",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/234",
-        "authors": [
-          "Victoria Rowe Holbrook"
-        ],
-        "issue": "9",
-        "date": "2025/10/23",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1068,
-        "pdf": 601,
-        "total": 1669
-      },
-      {
-        "id": 15,
-        "title": "Nature Strikes Back: A Post-human Gaze into Eco-critical Narratives of James Cameron’s Avatar",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/15",
-        "authors": [
-          "Sutirtho  Roy"
-        ],
-        "issue": "1",
-        "date": "2021/10/28",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1080,
-        "pdf": 571,
-        "total": 1651
-      },
-      {
-        "id": 307,
-        "title": "Posthuman Childhood and the Pedagogy of Becoming in Ursula K. Le Guin’s Catwings Series",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/307",
-        "authors": [
-          "Başak Ağın",
-          "Serra Süeda Öztürk"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1120,
-        "pdf": 519,
-        "total": 1639
-      },
-      {
-        "id": 158,
-        "title": "Self as a Failed Project in Samuel Beckett’s Krapp’s Last Tape",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/158",
-        "authors": [
-          "Candan Kızılgöl Özdemir"
-        ],
-        "issue": "9",
-        "date": "2025/10/23",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1015,
-        "pdf": 620,
-        "total": 1635
-      },
-      {
-        "id": 318,
-        "title": "Dünya Edebiyatı Konumunda Bilge Karasu",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/318",
-        "authors": [
-          "Azade Seyhan"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1057,
-        "pdf": 577,
-        "total": 1634
-      },
-      {
-        "id": 340,
-        "title": "The Well-Tempered Reader: The Legitimization of Adab in the Arabic Literary Tradition: Sarah R. Bin Tyeer, University of California Press, 2026. 250 pp.: ISBN 9780520424982",
-        "url": "https://nesirdergisi.com/index.php/nesir/article/view/340",
-        "authors": [
-          "Ahmet Barış Ekiz"
-        ],
-        "issue": "10",
-        "date": "2026/04/22",
-        "journal": "Nesir:  Journal of Literary Studies",
-        "abstract": 1083,
-        "pdf": 454,
-        "total": 1537
-      }
-    ]
-  }
+  ]
 }
